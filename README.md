@@ -74,15 +74,6 @@ The dataset contains medical attributes including:
 - Random Forest
 - Support Vector Machine (SVM)
 
-###  Model Evaluation
-- Accuracy Score
-- Confusion Matrix
-- Precision
-- Recall
-- F1 Score
-
----
-
 ##  Results
 
 The models were compared based on accuracy and evaluation metrics.  
@@ -112,7 +103,7 @@ Example:
 
 ##  How to Run the Project
 
-### 1️⃣ Clone the repository
+###  Clone the repository
 ```bash
 git clone https://github.com/your-username/heart-disease-prediction.git
 download dataset from this link:https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset
